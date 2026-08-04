@@ -46,7 +46,7 @@
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">sh2008122157</meta>
 		<meta property="schema:genre">Fiction</meta>
-		<dc:abstract>An older lothario interferes in the lives of a young married couple, driving them apart as each maintains their own innocence.</dc:abstract>
+		<meta property="schema:abstract">An older lothario interferes in the lives of a young married couple, driving them apart as each maintains their own innocence.</meta>
 		<dc:description>
 			&lt;p&gt;While on travels in the Mandarin Islands, Louis Trevelyan meets and then, on return to England, marries Emily Rowley, the eldest daughter of the governor of the Islands. They seem ideally suited, but Emily’s mother spots a potential sore spot: they both like to have their “own way.”&lt;/p&gt;
 			&lt;p&gt;For two years, and with the birth of their child, all goes well. But when the philandering Colonel Osborne—a lifelong friend of Emily’s father—comes calling in the Trevelyan home, their equilibrium is disastrously unsettled. The young husband imperiously insists on the older man’s exclusion; the proud and insulted wife insists she has every right to see her father’s old friend in all innocence.&lt;/p&gt;
