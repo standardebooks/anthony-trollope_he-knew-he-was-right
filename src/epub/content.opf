@@ -80,8 +80,8 @@
 		<dc:contributor id="transcriber-2">Joseph E. Loewenstein</dc:contributor>
 		<meta property="file-as" refines="#transcriber-2">Loewenstein, Joseph E.</meta>
 		<meta property="role" refines="#transcriber-2" scheme="marc:relators">trc</meta>
-		<dc:contributor id="transcriber-3">Delpine Lettau</dc:contributor>
-		<meta property="file-as" refines="#transcriber-3">Lettau, Delpine</meta>
+		<dc:contributor id="transcriber-3">Delphine Lettau</dc:contributor>
+		<meta property="file-as" refines="#transcriber-3">Lettau, Delphine</meta>
 		<meta property="role" refines="#transcriber-3" scheme="marc:relators">trc</meta>
 		<dc:contributor id="producer-1">David Reimer</dc:contributor>
 		<meta property="file-as" refines="#producer-1">Reimer, David</meta>
